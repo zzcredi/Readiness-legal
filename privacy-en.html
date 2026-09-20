@@ -39,9 +39,9 @@ footer{margin-top:52px;font-size:13px;color:#586460}
 <header class="brand"><div class="mark"></div><span class="word">Readiness</span></header>
 <nav><a href="privacy-ru.html">Русский</a><a href="terms-en.html">Terms of Use</a></nav>
 <h1>Privacy Policy</h1>
-<p class="eff">Readiness · Effective date: June 7, 2026</p>
+<p class="eff">Readiness · Effective date: September 19, 2026</p>
 
-<p class="lead">Readiness is built privacy-first. In plain terms: <strong>your health data stays on your iPhone.</strong> This policy explains exactly what the app does with your data.</p>
+<p class="lead">Readiness is built privacy-first. In plain terms: <strong>your Apple Health data stays on your iPhone.</strong> Pro's cloud analysis sends a handful of numbers derived from it — never the Health data itself — and can be switched off. This policy explains exactly what the app does with your data.</p>
 
 <h2>1. What the app reads</h2>
 <p>With your permission, Readiness reads the following from Apple Health (HealthKit):</p>
@@ -55,16 +55,28 @@ footer{margin-top:52px;font-size:13px;color:#586460}
 
 <h2>2. Where your data goes — nowhere</h2>
 <ul>
-<li>All processing happens <strong>on your device</strong>. Your health data is never uploaded, transmitted, or shared. There is no server, no account, and no login.</li>
+<li>Your score, your day logs and your Apple Health data are processed <strong>on your device</strong>. Your raw Health data is never uploaded, and there is no account and no login.</li>
+<li>The one exception is the Pro cloud analysis described in section 3, which sends a few numbers — never raw Health data — to our server. It is optional and can be switched off in Settings.</li>
 <li>Scores, day logs, and settings are stored locally on your device (and in your private iCloud device backup if you have that enabled — controlled by Apple, not us).</li>
 <li>We use <strong>no analytics or advertising SDKs</strong>. We do not track you and we collect no personal data.</li>
 </ul>
 
 <h2>3. AI insights</h2>
-<p>Insights are generated on your device. On iPhone 15 Pro and newer with Apple Intelligence enabled, Apple's on-device model may write them — this also runs locally and is not used to send your data to us. For everyone else, insights come from a built-in, on-device generator.</p>
+<p><strong>Free plans:</strong> insights are generated entirely on your device. On iPhone 15 Pro and newer with Apple Intelligence enabled, Apple's on-device model may write them — this also runs locally. For everyone else, insights come from a built-in, on-device generator. Nothing leaves your phone.</p>
+<p><strong>Readiness Pro:</strong> the deeper analysis and the coach chat are written by an AI model that runs on our server. When you open the app each day, Readiness sends that server:</p>
+<ul>
+<li>today's readiness score (0&ndash;100) and its zone;</li>
+<li>how far each metric sits from your own baseline, as a percentage;</li>
+<li>your recent daily scores;</li>
+<li>your language code, so the reply is in your language;</li>
+<li>for the coach chat, the messages you type in it;</li>
+<li>a short memory the coach keeps between conversations — up to eight one-line facts drawn from what you told it, such as a race you're training for or a niggle you mentioned. It is stored on your phone and sent back with each question. You can read it and erase it in the chat, under "What the coach remembers", and it never contains your health data.</li>
+</ul>
+<p>It does <strong>not</strong> send your name, email, account, device identifiers, or any raw Apple Health data. The request carries nothing that identifies you. Our server holds no database and stores no request contents; its logs record only that a request happened, its status and how long it took. To write the text, the server passes those numbers to an AI provider (currently OpenRouter, which routes the request to the model) over an encrypted connection, and returns the answer to your phone.</p>
+<p>You can turn this off: <em>Settings &rarr; AI insights &rarr; Cloud analysis</em>. With it off, Pro behaves like the free plan and everything stays on your device. The app also falls back to on-device or offline text whenever the server can't be reached.</p>
 
 <h2>4. Notifications</h2>
-<p>If you turn on the morning reminder, notifications are scheduled locally on your device. We do not run a server and send no push notifications.</p>
+<p>If you turn on the morning reminder, notifications are scheduled locally on your device. We send no push notifications.</p>
 
 <h2>5. Purchases</h2>
 <p>Readiness Pro subscriptions are processed by Apple through the App Store. We never see or store your payment details. Apple's privacy policy governs that transaction.</p>
@@ -73,10 +85,10 @@ footer{margin-top:52px;font-size:13px;color:#586460}
 <p>Readiness is not directed to children under 13 (or the minimum age required in your country) and does not knowingly collect data from them.</p>
 
 <h2>7. Deleting your data</h2>
-<p>Because everything is stored on your device, deleting the app removes your Readiness data from that device. Your Apple Health data itself stays in the Health app and is managed by you there.</p>
+<p>Everything Readiness keeps is stored on your device, so deleting the app removes your Readiness data from that device. We have nothing to delete on our side: the cloud analysis stores nothing. Your Apple Health data itself stays in the Health app and is managed by you there.</p>
 
 <h2>8. Changes to this policy</h2>
-<p>If a future version sends any data off your device (for example, an optional cloud AI feature), we will update this policy and the App Store privacy label <em>before</em> that feature ships, and describe it clearly.</p>
+<p>We update this policy and the App Store privacy label <em>before</em> any change to what leaves your device, and describe it clearly. The Pro cloud analysis in section 3 arrived this way in version 1.2.</p>
 
 <h2>9. Contact</h2>
 <p>Questions about this policy? Email <a href="mailto:zzcredi@gmail.com">zzcredi@gmail.com</a>.</p>
