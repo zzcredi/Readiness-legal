@@ -15,16 +15,21 @@ Ready-to-host static pages, mirroring your Sleep Architect legal site.
 - App Store Connect → **App Privacy** (Privacy Policy URL) and **App Information**
   (Privacy Policy + optional Terms / EULA URL)
 
-## Replace these placeholders before publishing
-`[EFFECTIVE DATE]` / `[ДАТА]` · `[CONTACT EMAIL]` / `[EMAIL]` ·
-`[DEVELOPER / ENTITY NAME]` / `[ИМЯ РАЗРАБОТЧИКА / ЮРЛИЦО]` ·
-`[JURISDICTION]` / `[ЮРИСДИКЦИЯ]` · `[YEAR]` / `[ГОД]`
+## Languages
+English, Russian, German and Spanish. `LegalLinks` opens the page in the
+interface language and falls back to English for any other. A new language
+needs both pages, a link in the switcher on every page, a card in `index.html`
+and its code in `LegalLinks.translated`.
 
 ## Notes
-- **Privacy Policy** is written to match the app's real v1.0 behaviour
-  (everything on-device, no server). It's accurate as-is once you fill the
-  placeholders. When v1.1 turns the cloud on, update section 8 / 2.
-- **Terms** is a generic starting template — review it (entity, jurisdiction,
-  liability) before publishing.
-- The Russian pages use formal «вы» (standard for legal text), unlike the app's
-  «ты». Say the word if you'd rather they match the app's «ты».
+- The privacy policy covers the Pro cloud analysis (section 3) and the PostHog
+  usage statistics (section 4). Update it and the App Privacy label before any
+  change to what leaves the device, as its section 9 promises.
+- Section 10 is the GDPR part: the controller (Uladzislau Radchykau, Georgia,
+  the seller name in the App Store), legal bases, recipients (Railway,
+  OpenRouter, PostHog) and rights. A new server host or AI provider goes there
+  too, in all four languages.
+- Terms started from a generic template. A lawyer's look at liability,
+  governing law and EU consumer rules is still worth it.
+- Legal pages use the formal address (Russian «вы», German «Sie», Spanish
+  «usted»), unlike the app's informal tone.
