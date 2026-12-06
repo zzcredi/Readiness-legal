@@ -27,7 +27,7 @@ and its code in `LegalLinks.translated`.
   change to what leaves the device, as its section 9 promises.
 - Section 10 is the GDPR part: the controller (Uladzislau Radchykau, Georgia,
   the seller name in the App Store), legal bases, recipients (Railway,
-  OpenRouter, PostHog) and rights. A new server host or AI provider goes there
+  OpenRouter, PostHog, and Apple for the Apple Ads attribution) and rights. A new server host or AI provider goes there
   too, in all four languages.
 - Terms started from a generic template. A lawyer's look at liability,
   governing law and EU consumer rules is still worth it.
